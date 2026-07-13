@@ -1,0 +1,24 @@
+import { BrowserRouter, Routes, Route } from "react-router-dom";
+import Home from "./pages/Home";
+import Work from "./pages/Work";
+import WorkAllMarket from "./pages/WorkAllMarket";
+import WorkWavehead from "./pages/WorkWavehead";
+import WorkMeridian from "./pages/WorkMeridian";
+import About from "./pages/About";
+
+function App() {
+  return (
+    <BrowserRouter>
+      <Routes>
+        <Route path="/" element={<Home />} />
+        <Route path="/work" element={<Work />} />
+        <Route path="/work/all-market" element={<WorkAllMarket />} />
+        <Route path="/work/wavehead" element={<WorkWavehead />} />
+        <Route path="/work/meridian" element={<WorkMeridian />} />
+        <Route path="/about" element={<About />} />
+      </Routes>
+    </BrowserRouter>
+  );
+}
+
+export default App;
