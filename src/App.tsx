@@ -4,6 +4,7 @@ import Work from "./pages/Work";
 import WorkAllMarket from "./pages/WorkAllMarket";
 import WorkWavehead from "./pages/WorkWavehead";
 import WorkMeridian from "./pages/WorkMeridian";
+import WorkPlanetChow from "./pages/WorkPlanetChow";
 import About from "./pages/About";
 
 function App() {
@@ -15,6 +16,7 @@ function App() {
         <Route path="/work/all-market" element={<WorkAllMarket />} />
         <Route path="/work/wavehead" element={<WorkWavehead />} />
         <Route path="/work/meridian" element={<WorkMeridian />} />
+        <Route path="/work/planet-chow" element={<WorkPlanetChow />} />
         <Route path="/about" element={<About />} />
       </Routes>
     </BrowserRouter>

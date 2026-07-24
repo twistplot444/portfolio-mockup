@@ -1,6 +1,6 @@
 import ProjectCaseStudy from "./ProjectCaseStudy";
 import WaveheadTeaser from "./WaveheadTeaser";
-import MeridianTeaser from "./MeridianTeaser";
+import PlanetChowTeaser from "./PlanetChowTeaser";
 
 export default function ProjectGrid() {
   return (
@@ -8,7 +8,7 @@ export default function ProjectGrid() {
       <ProjectCaseStudy />
       <div className="project-grid__row">
         <WaveheadTeaser />
-        <MeridianTeaser />
+        <PlanetChowTeaser />
       </div>
     </section>
   );

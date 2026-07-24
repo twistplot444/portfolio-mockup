@@ -18,6 +18,11 @@ import meridianMarkets from "../../assets/work/meridian/markets.png";
 import meridianTrade from "../../assets/work/meridian/trade-terminal.png";
 import meridianEarn from "../../assets/work/meridian/earn.png";
 
+import planetChowOrbit from "../../assets/work/planet-chow/orbit.png";
+import planetChowFestival from "../../assets/work/planet-chow/festival.png";
+import planetChowDrop from "../../assets/work/planet-chow/drop.png";
+import planetChowCertified from "../../assets/work/planet-chow/certified.png";
+
 export default function Work() {
   return (
     <>
@@ -59,6 +64,18 @@ export default function Work() {
               { src: meridianMarkets, caption: "Markets" },
               { src: meridianTrade, caption: "Trade terminal" },
               { src: meridianEarn, caption: "Earn" },
+            ]}
+          />
+          <WorkListEntry
+            eyebrow="Brand & web experience"
+            title="Planet Chow"
+            description="A scroll-cinematic brand site for a global food culture movement, flying visitors through the festival, the studio, the drop, and the certified marketplace as one continuous world."
+            href="/work/planet-chow"
+            screens={[
+              { src: planetChowOrbit, caption: "Orbit" },
+              { src: planetChowFestival, caption: "Festival" },
+              { src: planetChowDrop, caption: "The Drop" },
+              { src: planetChowCertified, caption: "Certified" },
             ]}
           />
         </div>

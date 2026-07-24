@@ -868,6 +868,28 @@ img {
   line-height: 1.5;
 }
 
+/* Scroll demo video */
+
+.cs-video {
+  margin-top: 4px;
+}
+
+.cs-video__player {
+  width: 100%;
+  display: block;
+  border-radius: 16px;
+  border: 1px solid rgba(13, 13, 12, 0.08);
+  box-shadow: 0 16px 32px -18px rgba(13, 13, 12, 0.35);
+  background: #0a0b0a;
+}
+
+.cs-video__caption {
+  margin-top: 10px;
+  font-size: 0.78rem;
+  color: var(--color-muted);
+  text-align: center;
+}
+
 /* Screens row */
 
 .screens-row {
