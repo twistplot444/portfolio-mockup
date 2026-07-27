@@ -7,6 +7,9 @@ export default function NavBar() {
         <Link to="/work" className="pill pill--outline">
           Work
         </Link>
+        <Link to="/store" className="pill pill--outline">
+          Store
+        </Link>
         <Link to="/about" className="pill pill--outline">
           About
         </Link>

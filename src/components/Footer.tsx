@@ -28,6 +28,9 @@ export default function Footer() {
             <Link to="/work">Work</Link>
           </li>
           <li>
+            <Link to="/store">Store</Link>
+          </li>
+          <li>
             <Link to="/about">About</Link>
           </li>
         </ul>
