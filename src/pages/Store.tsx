@@ -9,6 +9,13 @@ const listings = [
     status: "Available",
     visualLabel: "NS",
   },
+  {
+    name: "Fashion Website Version 1",
+    url: "https://fashion-website-version-1.vercel.app",
+    price: "£400",
+    status: "Available",
+    visualLabel: "FW",
+  },
 ];
 
 export default function Store() {
@@ -20,10 +27,6 @@ export default function Store() {
 
         <section className="store-intro">
           <p className="about-intro__lede">Websites available for sale.</p>
-          <p className="cs-prose">
-            This list will grow as I ship more builds. For now, there is one
-            website available.
-          </p>
         </section>
 
         <section className="store-list" aria-label="Websites for sale">
