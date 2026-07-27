@@ -8,6 +8,7 @@ const listings = [
     price: "£350",
     status: "Available",
     visualLabel: "NS",
+    visualStyle: "salon",
   },
   {
     name: "Fashion Website Version 1",
@@ -15,6 +16,7 @@ const listings = [
     price: "£400",
     status: "Available",
     visualLabel: "FW",
+    visualStyle: "fashion",
   },
 ];
 
@@ -33,7 +35,10 @@ export default function Store() {
           {listings.map((listing) => (
             <article key={listing.url} className="store-item">
               <div className="store-item__layout">
-                <div className="store-item__thumb" aria-hidden="true">
+                <div
+                  className={`store-item__thumb store-item__thumb--${listing.visualStyle}`}
+                  aria-hidden="true"
+                >
                   <span>{listing.visualLabel}</span>
                 </div>
                 <div className="store-item__content">

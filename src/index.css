@@ -582,6 +582,24 @@ img {
   color: rgba(255, 255, 255, 0.94);
 }
 
+.store-item__thumb--fashion {
+  background:
+    radial-gradient(circle at 80% 18%, rgba(255, 255, 255, 0.72) 0 21%, transparent 42%),
+    linear-gradient(150deg, #0f1622 0%, #334460 52%, #d6bc95 100%);
+}
+
+.store-item__thumb--fashion::after {
+  inset: 50% 10% auto -6%;
+  height: 44%;
+  border-radius: 14px;
+  background: rgba(255, 255, 255, 0.26);
+  transform: rotate(-10deg);
+}
+
+.store-item__thumb--fashion span {
+  color: rgba(255, 249, 237, 0.95);
+}
+
 .store-item__content {
   display: flex;
   flex-direction: column;
