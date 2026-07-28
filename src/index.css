@@ -240,6 +240,14 @@ img {
   color: var(--color-ink);
 }
 
+.project-card__blurb {
+  font-size: 0.95rem;
+  line-height: 1.5;
+  color: var(--color-muted);
+  max-width: 52ch;
+  margin-top: -2px;
+}
+
 .project-card__frame {
   background: var(--color-card);
   border-radius: 20px;
@@ -384,6 +392,20 @@ img {
   font-size: clamp(1.4rem, 3.2vw, 2.1rem);
   line-height: 1.35;
   letter-spacing: -0.01em;
+}
+
+.bio__detail {
+  font-family: var(--font-body);
+  font-weight: 400;
+  font-size: clamp(1rem, 1.6vw, 1.15rem);
+  line-height: 1.6;
+  color: var(--color-muted);
+  max-width: 62ch;
+}
+
+.bio__detail strong {
+  font-weight: 600;
+  color: var(--color-ink);
 }
 
 /* Contact wordmark */
