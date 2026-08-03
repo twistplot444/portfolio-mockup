@@ -1,5 +1,8 @@
+import { useState } from "react";
 import NavBar from "../components/NavBar";
 import Footer from "../components/Footer";
+import SkillModal from "../components/SkillModal";
+import { SKILL_MODALS } from "../data/skillModals";
 import aboutFigurine from "../../assets/about-figurine.png";
 
 const SKILLS = [
@@ -10,6 +13,8 @@ const SKILLS = [
 ];
 
 export default function About() {
+  const [activeSkill, setActiveSkill] = useState<string | null>(null);
+
   return (
     <>
       <NavBar />
@@ -57,8 +62,14 @@ export default function About() {
           <h2 className="about-skills__heading">Skills</h2>
           <ul className="about-skills__list">
             {SKILLS.map((skill) => (
-              <li key={skill} className="skill-pill">
-                {skill}
+              <li key={skill}>
+                <button
+                  type="button"
+                  className="skill-pill skill-pill--button"
+                  onClick={() => setActiveSkill(skill)}
+                >
+                  {skill}
+                </button>
               </li>
             ))}
           </ul>
@@ -71,6 +82,12 @@ export default function About() {
         </div>
       </main>
       <Footer />
+      {activeSkill && (
+        <SkillModal
+          content={SKILL_MODALS[activeSkill]}
+          onClose={() => setActiveSkill(null)}
+        />
+      )}
     </>
   );
 }
