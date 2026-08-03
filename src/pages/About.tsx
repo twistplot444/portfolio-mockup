@@ -2,6 +2,13 @@ import NavBar from "../components/NavBar";
 import Footer from "../components/Footer";
 import aboutFigurine from "../../assets/about-figurine.png";
 
+const SKILLS = [
+  "Web Design & Development",
+  "UX Research",
+  "User Interface Design",
+  "SEO & Digital Marketing",
+];
+
 export default function About() {
   return (
     <>
@@ -44,6 +51,17 @@ export default function About() {
             means rolling up my sleeves to build out websites and optimize
             them for search engines.
           </p>
+        </section>
+
+        <section className="about-skills" aria-label="Skills">
+          <h2 className="about-skills__heading">Skills</h2>
+          <ul className="about-skills__list">
+            {SKILLS.map((skill) => (
+              <li key={skill} className="skill-pill">
+                {skill}
+              </li>
+            ))}
+          </ul>
         </section>
 
         <div className="cs-cta">
