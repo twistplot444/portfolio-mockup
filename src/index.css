@@ -1456,3 +1456,92 @@ img {
   align-self: flex-start;
   margin-top: 24px;
 }
+
+/* Tilted grid hero (src/components/ui/tilted-grid-hero.tsx) — plain-CSS
+   equivalents of the component's original Tailwind classes */
+.tgh {
+  position: relative;
+  overflow: hidden;
+}
+.tgh__band {
+  pointer-events: none;
+  position: absolute;
+  inset: 0;
+  transition: opacity 500ms ease;
+}
+.tgh__tile {
+  position: absolute;
+}
+.tgh__slice {
+  position: absolute;
+  top: 0;
+  overflow: hidden;
+  background: var(--color-card);
+}
+.tgh__slice--first {
+  border-radius: 8px 0 0 8px;
+}
+.tgh__slice--last {
+  border-radius: 0 8px 8px 0;
+}
+.tgh__img {
+  position: absolute;
+  top: 0;
+  max-width: none;
+  object-fit: cover;
+}
+
+/* Homepage Work section built on the tilted grid */
+.work-showcase {
+  height: clamp(620px, 88vh, 900px);
+  margin-block: clamp(24px, 5vh, 56px);
+}
+.work-showcase__content {
+  position: relative;
+  z-index: 1;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+  padding-block: clamp(16px, 4vh, 40px);
+  text-align: center;
+  pointer-events: none;
+}
+.work-showcase__content a,
+.work-showcase__content button {
+  pointer-events: auto;
+}
+.work-showcase__foot {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+  padding-inline: var(--edge);
+}
+.work-showcase__intro {
+  max-width: 36rem;
+  font-size: 0.95rem;
+  line-height: 1.5;
+  color: var(--color-muted);
+}
+.work-showcase__links {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+@media (max-width: 700px) {
+  .work-showcase {
+    height: 760px;
+  }
+  /* The band's swollen ends reach the lower third on a phone, so drop the
+     intro line and keep only the project links below it. */
+  .work-showcase__intro {
+    display: none;
+  }
+}

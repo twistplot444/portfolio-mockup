@@ -1,7 +1,6 @@
 import NavBar from "../components/NavBar";
 import Hero from "../components/Hero";
-import WorkHeading from "../components/WorkHeading";
-import ProjectGrid from "../components/ProjectGrid";
+import WorkShowcase from "../components/WorkShowcase";
 import Bio from "../components/Bio";
 import ContactWordmark from "../components/ContactWordmark";
 import Footer from "../components/Footer";
@@ -12,8 +11,7 @@ export default function Home() {
       <NavBar />
       <main>
         <Hero />
-        <WorkHeading />
-        <ProjectGrid />
+        <WorkShowcase />
         <Bio />
         <ContactWordmark />
       </main>
