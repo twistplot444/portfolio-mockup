@@ -38,6 +38,8 @@ export default function WorkRevel() {
       <NavBar />
       <main className="case-study-page">
         <CaseStudyHero
+          liveUrl="https://revelexchange.co.uk"
+          liveLabel="Visit revelexchange.co.uk"
           title="Revel Exchange"
           subtitle="Identity and website for my own growth and conversion agency, built around a two-line wordmark and a single orange accent."
           meta={[
@@ -96,7 +98,7 @@ export default function WorkRevel() {
             screens={[
               { src: heroScreen, caption: "Home hero" },
               { src: projectsScreen, caption: "Projects" },
-              { src: orderingScreen, caption: "Restaurant ordering page" },
+              { src: orderingScreen, caption: "The Regulars System page" },
             ]}
           />
           <p className="cs-prose cs-note">

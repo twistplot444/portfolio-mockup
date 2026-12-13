@@ -7,9 +7,11 @@ type CaseStudyHeroProps = {
   title: string;
   subtitle: string;
   meta: MetaItem[];
+  liveUrl?: string;
+  liveLabel?: string;
 };
 
-export default function CaseStudyHero({ title, subtitle, meta }: CaseStudyHeroProps) {
+export default function CaseStudyHero({ title, subtitle, meta, liveUrl, liveLabel }: CaseStudyHeroProps) {
   return (
     <header className="cs-hero">
       <p className="cs-eyebrow">Case study</p>
@@ -23,6 +25,16 @@ export default function CaseStudyHero({ title, subtitle, meta }: CaseStudyHeroPr
           </div>
         ))}
       </dl>
+      {liveUrl && (
+        <a
+          href={liveUrl}
+          className="pill pill--outline cs-hero__live"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          {liveLabel ?? "Visit the website"} ↗
+        </a>
+      )}
     </header>
   );
 }

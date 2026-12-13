@@ -50,12 +50,20 @@ const TYPE_ROLES = [
   { stat: "Roboto", label: "body copy, and wide-tracked caps for dish names and buttons" },
 ];
 
+const OUTCOME_STATS = [
+  { value: "2,098", label: "page visits in 30 days, up 604%" },
+  { value: "511", label: "visitors, up 461.5%" },
+  { value: "832", label: "sessions" },
+];
+
 export default function WorkMideLagos() {
   return (
     <>
       <NavBar />
       <main className="case-study-page">
         <CaseStudyHero
+          liveUrl="https://midelagos.com"
+          liveLabel="Visit midelagos.com"
           title="Mídé Lagos"
           subtitle="A direct-ordering website, iPhone app and staff tools for a Nigerian restaurant in Birmingham, designed to sit inside the restaurant's existing brand."
           meta={[
@@ -144,8 +152,20 @@ export default function WorkMideLagos() {
         <Section index="05 — Outcome" title="Where it stands">
           <p className="cs-prose">
             The website is live at midelagos.com with direct ordering and
-            Club Lagos rewards. The iPhone app is in pre-launch, so there
-            are no order numbers to report yet.
+            Club Lagos rewards. The iPhone app is in pre-launch. In the
+            first month after the new site went live, traffic climbed
+            sharply on the month before.
+          </p>
+          <div className="outcome-stats">
+            {OUTCOME_STATS.map((stat) => (
+              <div className="outcome-stats__item" key={stat.label}>
+                <span className="outcome-stats__value">{stat.value}</span>
+                <span className="outcome-stats__label">{stat.label}</span>
+              </div>
+            ))}
+          </div>
+          <p className="cs-prose cs-note">
+            13 November to 13 December 2026, from the site's PostHog analytics.
           </p>
         </Section>
 
