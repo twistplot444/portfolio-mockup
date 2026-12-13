@@ -1,6 +1,7 @@
 import NavBar from "../components/NavBar";
 import Footer from "../components/Footer";
 import Section from "../components/casestudy/Section";
+import BriefSection from "../components/casestudy/BriefSection";
 import CaseStudyHero from "../components/casestudy/CaseStudyHero";
 import ScreensRow from "../components/casestudy/ScreensRow";
 import PlanetChowTypeScale from "../components/casestudy/PlanetChowTypeScale";
@@ -95,6 +96,12 @@ export default function WorkPlanetChow() {
           </p>
         </Section>
 
+        <BriefSection
+          brief="Present a food festival, a media studio, a streetwear drop, an awards show and a certified marketplace under one brand name."
+          constraints="Five very different offers that could easily split into five disconnected sites and lose the sense of one movement."
+          answer="One planet you scroll down through: eight chapters in a single continuous camera move, a colour per chapter, and condensed type built to shout."
+        />
+
         <Section index="01 — Direction" title="Three principles behind the design">
           <div className="insight-grid">
             {DIRECTION_PRINCIPLES.map((item) => (
@@ -160,6 +167,7 @@ export default function WorkPlanetChow() {
 
         <Section index="04 — Screens" title="From orbit to the ecosystem">
           <ScreensRow
+            project="Planet Chow"
             screens={[
               { src: orbitScreen, caption: "Orbit" },
               { src: festivalScreen, caption: "Festival" },

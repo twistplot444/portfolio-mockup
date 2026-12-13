@@ -1,6 +1,7 @@
 import NavBar from "../components/NavBar";
 import Footer from "../components/Footer";
 import Section from "../components/casestudy/Section";
+import BriefSection from "../components/casestudy/BriefSection";
 import CaseStudyHero from "../components/casestudy/CaseStudyHero";
 import ScreensRow from "../components/casestudy/ScreensRow";
 import TypeScale from "../components/casestudy/TypeScale";
@@ -90,6 +91,12 @@ export default function WorkAllMarket() {
             kitchen table or workshop.
           </p>
         </Section>
+
+        <BriefSection
+          brief="Design a marketplace that feels as considered as a single-brand app, giving buyers one trustworthy place to find independent sellers."
+          constraints="Any order might ship from a different maker's kitchen table or workshop, so the design had to be honest about multi-vendor delivery, across iOS and Android."
+          answer="Six flows under one navigation model, a token-based system with 11 semantic colours, and two rounds of usability testing, handed off with redlines and AA contrast checked throughout."
+        />
 
         <Section
           index="01 — Research"
@@ -182,6 +189,7 @@ export default function WorkAllMarket() {
 
         <Section index="04 — Screens" title="From first open to first sale">
           <ScreensRow
+            project="All Market"
             screens={[
               { src: onboardingWelcome, caption: "Welcome" },
               { src: searchResults, caption: "Search" },

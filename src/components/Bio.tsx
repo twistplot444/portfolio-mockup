@@ -2,8 +2,8 @@ export default function Bio() {
   return (
     <section className="bio">
       <p className="bio__text">
-        I've spent more than five years teaming up with folks to craft cool
-        designs that actually meet real user needs.
+        I've spent six years turning briefs into designs that meet real user
+        needs, from research to shipped product.
       </p>
       <p className="bio__detail">
         I'm a product designer working across mobile and web. My work spans
@@ -12,7 +12,9 @@ export default function Bio() {
         marketplace app with 80+ screens covering buyer browsing, multi-vendor
         checkout, and seller inventory and order management;
         <strong> Meridian</strong>, a crypto trading terminal; and brand-led sites
-        for <strong>Wavehead</strong> and <strong>Planet Chow</strong>. I work
+        for <strong>Wavehead</strong> and <strong>Planet Chow</strong>; and
+        <strong> Mídé Lagos</strong>, a direct-ordering website and app for a
+        Birmingham restaurant. I work
         end to end research, user flows, interface design, and prototyping in
         Figma staying close to engineering right through to a shipped product.
       </p>

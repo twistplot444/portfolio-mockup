@@ -23,6 +23,15 @@ import planetChowFestival from "../../assets/work/planet-chow/festival.png";
 import planetChowDrop from "../../assets/work/planet-chow/drop.png";
 import planetChowCertified from "../../assets/work/planet-chow/certified.png";
 
+import mideHome from "../../assets/work/mide-lagos/home.jpg";
+import mideMenu from "../../assets/work/mide-lagos/menu.jpg";
+import mideOrder from "../../assets/work/mide-lagos/order.jpg";
+import mideRewards from "../../assets/work/mide-lagos/rewards.jpg";
+
+import revelHero from "../../assets/work/revel/hero.jpg";
+import revelProjects from "../../assets/work/revel/projects.jpg";
+import revelOrdering from "../../assets/work/revel/ordering.jpg";
+
 export default function Work() {
   return (
     <>
@@ -76,6 +85,29 @@ export default function Work() {
               { src: planetChowFestival, caption: "Festival" },
               { src: planetChowDrop, caption: "The Drop" },
               { src: planetChowCertified, caption: "Certified" },
+            ]}
+          />
+          <WorkListEntry
+            eyebrow="Restaurant ordering · web & app"
+            title="Mídé Lagos"
+            description="A direct-ordering website, iPhone app and staff tools for a Nigerian restaurant in Birmingham, designed to sit inside the restaurant's existing brand."
+            href="/work/mide-lagos"
+            screens={[
+              { src: mideHome, caption: "Home" },
+              { src: mideMenu, caption: "Menu" },
+              { src: mideOrder, caption: "Order online" },
+              { src: mideRewards, caption: "Club Lagos" },
+            ]}
+          />
+          <WorkListEntry
+            eyebrow="Agency identity & web"
+            title="Revel Exchange"
+            description="Identity and website for my own growth and conversion agency, built around a two-line wordmark and a single orange accent."
+            href="/work/revel-exchange"
+            screens={[
+              { src: revelHero, caption: "Home hero" },
+              { src: revelProjects, caption: "Projects" },
+              { src: revelOrdering, caption: "Restaurant ordering" },
             ]}
           />
         </div>

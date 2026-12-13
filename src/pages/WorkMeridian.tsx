@@ -1,6 +1,7 @@
 import NavBar from "../components/NavBar";
 import Footer from "../components/Footer";
 import Section from "../components/casestudy/Section";
+import BriefSection from "../components/casestudy/BriefSection";
 import CaseStudyHero from "../components/casestudy/CaseStudyHero";
 import ScreensRow from "../components/casestudy/ScreensRow";
 import MeridianTypeScale from "../components/casestudy/MeridianTypeScale";
@@ -77,6 +78,12 @@ export default function WorkMeridian() {
           </p>
         </Section>
 
+        <BriefSection
+          brief="An exchange a first-time trader is comfortable clicking “Get started” on, that still holds up as the daily tool of someone trading real size."
+          constraints="Two very different audiences in one interface, with fees and licensing detail that had to be readable rather than buried."
+          answer="Numbers do the convincing, dark by default, one typeface per job: a 10-token dark-mode system that runs from the landing page to the live trading terminal."
+        />
+
         <Section index="01 — Direction" title="Three principles behind the design">
           <div className="insight-grid">
             {DIRECTION_PRINCIPLES.map((item) => (
@@ -141,6 +148,7 @@ export default function WorkMeridian() {
 
         <Section index="04 — Screens" title="From the landing page to the order book">
           <ScreensRow
+            project="Meridian"
             screens={[
               { src: heroScreen, caption: "Landing" },
               { src: marketsScreen, caption: "Markets" },

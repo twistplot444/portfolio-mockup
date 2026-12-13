@@ -1444,3 +1444,10 @@ img {
     gap: 20px;
   }
 }
+
+/* Small disclosure line under a screens row (e.g. AI-generated imagery) */
+.cs-note {
+  margin-top: 16px;
+  font-size: 0.85rem;
+  color: var(--color-muted);
+}

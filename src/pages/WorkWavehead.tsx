@@ -1,6 +1,7 @@
 import NavBar from "../components/NavBar";
 import Footer from "../components/Footer";
 import Section from "../components/casestudy/Section";
+import BriefSection from "../components/casestudy/BriefSection";
 import CaseStudyHero from "../components/casestudy/CaseStudyHero";
 import ScreensRow from "../components/casestudy/ScreensRow";
 import WaveheadTypeScale from "../components/casestudy/WaveheadTypeScale";
@@ -78,6 +79,12 @@ export default function WorkWavehead() {
           </p>
         </Section>
 
+        <BriefSection
+          brief="A site that reads like an established creative agency, not a template, for a business selling radio and audio to brands new to the medium."
+          constraints="A two-person founding team had to keep it updated themselves, without a designer in the loop for every post or service."
+          answer="Credibility over hype: an editorial single-typeface system, real founders instead of stock photography, and CMS-backed services and blog."
+        />
+
         <Section
           index="01 — Direction"
           title="Three principles behind the design"
@@ -144,6 +151,7 @@ export default function WorkWavehead() {
 
         <Section index="04 — Screens" title="From homepage to detail page">
           <ScreensRow
+            project="Wavehead"
             screens={[
               { src: homeScreen, caption: "Home" },
               { src: aboutScreen, caption: "About" },

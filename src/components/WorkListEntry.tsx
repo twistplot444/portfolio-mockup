@@ -25,7 +25,7 @@ export default function WorkListEntry({ eyebrow, title, description, screens, hr
         </div>
         <span className="work-entry__link">View case study →</span>
       </div>
-      <ScreensRow screens={screens} />
+      <ScreensRow screens={screens} project={title} />
     </Link>
   );
 }
