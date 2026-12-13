@@ -14,12 +14,15 @@ import meridianHero from "../../assets/work/meridian/hero.png";
 import meridianTrade from "../../assets/work/meridian/trade-terminal.png";
 import planetChowOrbit from "../../assets/work/planet-chow/orbit.png";
 import planetChowFestival from "../../assets/work/planet-chow/festival.png";
+import figHome from "../../assets/work/8figurez/home.jpg";
+import figPress from "../../assets/work/8figurez/press.jpg";
 
 // Interleaved so no two neighbouring tiles come from the same project.
 const IMAGES: TiltedGridImage[] = [
   { src: mideHome, alt: "Mídé Lagos home page" },
   { src: allMarketLight, alt: "All Market app screens" },
   { src: revelOrdering, alt: "Revel Exchange, The Regulars System page" },
+  { src: figHome, alt: "8Figurez artist website home page" },
   { src: waveheadHome, alt: "Wavehead home page" },
   { src: meridianHero, alt: "Meridian landing page" },
   { src: planetChowOrbit, alt: "Planet Chow orbit chapter" },
@@ -30,12 +33,14 @@ const IMAGES: TiltedGridImage[] = [
   { src: meridianTrade, alt: "Meridian trade terminal" },
   { src: planetChowFestival, alt: "Planet Chow festival chapter" },
   { src: mideRewards, alt: "Mídé Lagos Club Lagos rewards" },
+  { src: figPress, alt: "8Figurez press kit" },
 ];
 
 const PROJECTS = [
   { title: "All Market", href: "/work/all-market" },
   { title: "Mídé Lagos", href: "/work/mide-lagos" },
   { title: "Revel Exchange", href: "/work/revel-exchange" },
+  { title: "8Figurez", href: "/work/8figurez" },
   { title: "Wavehead", href: "/work/wavehead" },
   { title: "Meridian", href: "/work/meridian" },
   { title: "Planet Chow", href: "/work/planet-chow" },
@@ -58,7 +63,7 @@ export default function WorkShowcase() {
           </h2>
           <div className="work-showcase__foot">
             <p className="work-showcase__intro">
-              Marketplace apps, restaurant ordering, fintech and brand sites,
+              Marketplace apps, restaurant ordering, fintech, artist and brand sites,
               each starting from a brief.
             </p>
             <ul className="work-showcase__links">

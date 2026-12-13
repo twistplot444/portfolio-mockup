@@ -32,6 +32,11 @@ import revelHero from "../../assets/work/revel/hero.jpg";
 import revelProjects from "../../assets/work/revel/projects.jpg";
 import revelOrdering from "../../assets/work/revel/ordering.jpg";
 
+import figHome from "../../assets/work/8figurez/home.jpg";
+import figMusic from "../../assets/work/8figurez/music.jpg";
+import figRelease from "../../assets/work/8figurez/release.jpg";
+import figPress from "../../assets/work/8figurez/press.jpg";
+
 export default function Work() {
   return (
     <>
@@ -97,6 +102,18 @@ export default function Work() {
               { src: mideMenu, caption: "Menu" },
               { src: mideOrder, caption: "Order online" },
               { src: mideRewards, caption: "Club Lagos" },
+            ]}
+          />
+          <WorkListEntry
+            eyebrow="Artist website"
+            title="8Figurez"
+            description="The official website for an independent Afrofusion, Afropop and R&B artist, built to send fans to the music and promoters and press to the right door."
+            href="/work/8figurez"
+            screens={[
+              { src: figHome, caption: "Home" },
+              { src: figMusic, caption: "Music" },
+              { src: figRelease, caption: "Release page" },
+              { src: figPress, caption: "Press kit" },
             ]}
           />
           <WorkListEntry
