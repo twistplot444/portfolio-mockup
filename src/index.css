@@ -403,9 +403,14 @@ img {
   max-width: 62ch;
 }
 
-.bio__detail strong {
+.bio__detail strong,
+.bio__detail a {
   font-weight: 600;
   color: var(--color-ink);
+}
+
+.bio__detail a {
+  text-underline-offset: 0.2em;
 }
 
 /* Contact wordmark */

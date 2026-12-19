@@ -18,6 +18,11 @@ export default function Bio() {
         end to end research, user flows, interface design, and prototyping in
         Figma staying close to engineering right through to a shipped product.
       </p>
+      <p className="bio__detail">
+        I'm also the founder of{" "}
+        <a href="https://revelexchange.co.uk/">Revel Exchange</a>, makers of The
+        Regulars System.
+      </p>
       <a href="mailto:hello@bolutifebankole.com" className="pill pill--solid">
         Get in touch
       </a>
